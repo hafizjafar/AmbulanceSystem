@@ -7,14 +7,14 @@ namespace AmbulanceSystemConsole.Models
     public class Enums
     {
 
-        enum Priority
+        public enum Priorities
         {
             low=1,
             medium,
             high
 
         }
-        enum EmergencyStatus
+        public enum EmergencyStatus
         {
             Created=1,
             Assigned,
