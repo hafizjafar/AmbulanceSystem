@@ -8,19 +8,19 @@ namespace AmbulanceSystemConsole.Models
     {
         static int _id = 1000;
 
-        public Ambulance( string plate, string driverName, bool isAvailable)
+        public Ambulance( string plate, string driverName)
         {
-            _id++;
             Id = _id;
+            Id++;
             Plate = plate;
             DriverName = driverName;
-            IsAvailable = isAvailable;
+            IsAvailable = true;
         }
 
         public int Id { get; private set; }
         public string Plate { get; private set; }
         public string DriverName { get; private set; }
-        public bool IsAvailable { get; private set; }
+        public bool IsAvailable;
 
     }
 }

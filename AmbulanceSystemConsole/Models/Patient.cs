@@ -5,7 +5,7 @@ using System.Text;
 
 namespace AmbulanceSystemConsole.Models
 {
-    internal class Patient : Helper
+    internal class Patient 
     {
         static int _id = 1000;
 

@@ -7,7 +7,7 @@ namespace AmbulanceSystemConsole.Helpers
 {
     public class Helper
     {
-        static int id = 1000;
+        private static int _id = 1000;
         public static bool CheckFullName(string fullname)
         {
             if (fullname.Length < 5) { return false; }
@@ -47,12 +47,12 @@ namespace AmbulanceSystemConsole.Helpers
             }
 
         }
-        public static string GenerateCaseNo() 
+        public static int GenerateCaseNo() 
         {
-            id++;
-            string Case = "EMG" + id;
+            _id++;
+            
 
-            return Case;
+            return _id;
         
         
        }
